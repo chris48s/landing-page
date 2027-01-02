@@ -13,6 +13,6 @@
   },
   "devDependencies": {
     "cspell": "^10.7.0",
-    "html-validate": "^11.23.0"
+    "html-validate": "^11.30.0"
   }
 }
